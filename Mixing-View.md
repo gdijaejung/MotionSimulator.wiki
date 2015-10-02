@@ -39,6 +39,7 @@ mixing_bias_heave = 0
 ### Mixing Script
 - 각 입력에 대한 비율값을 설정한다. 0 ~ 1 사이 값이어야 한다.
 - 문법
+    - # : 주석의 시작
     - input : 입력 종류를 지정한다.
         - joystick, udp, motionwave 중 복수의 장치를 선택할 수 있다.
     - mixing_input1_ ~ : 조이스틱
