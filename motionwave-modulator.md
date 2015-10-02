@@ -62,7 +62,7 @@ spline_interpolation_rate = 10
 ```
 
 - 입력은 roll, pitch, yaw, heave 다.
-- 최종 계산 결과는 다음과 같다.
+- 최종 계산 결과는 다음과 같다. (대략적인 계산 법이다.)
     - roll = (new_roll - old_roll) * roll_proportion
     - pitch = (new_pitch - old_pitch) * pitch_proportion 
     - yaw = (new_yaw - old_yaw) * yaw_proportion 
@@ -72,4 +72,17 @@ spline_interpolation_rate = 10
     - out_yaw = yaw * yaw * yaw_c1 + yaw * yaw_c2 + yaw_c3
     - out_heave = heave * heave * heave_c1 + heave * heave_c2 + heave_c3
 - 예외상황 처리
-    - recover, difference, 
+    - recover
+        - 특정 값으로 복원하는 역할
+        - 모션 동작은 절대값이 아니라 변화 값에의해 사람이 인식하므로, 최대 변화를 줄 수 있는 중간 값으로 복원해야 한다.
+        - yaw_recover_enable : 활성화 여부 설정
+        - yaw_recover_target : 복원 될 목표값
+        - yaw_recover_proportion : 복원 속도, 현재 값과 목표 값의 차의 비율만큼 복원된다.
+    - difference 
+        - 변화량이 클때, 최대치를 정해주는 역할
+        - yaw_max_difference_enable : 최대 변화량 체크 여부 설정
+        - yaw_max_difference : 허용 가능한 최대 변화량
+        - yaw_range : 값이 표현하는 범위 (최대 변화량을 넘어갈 경우, 대부분 max값 제한에의한 문제이기 때문에 값을 재가공해야 한다.)
+
+
+
