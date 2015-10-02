@@ -2,6 +2,7 @@
 
 ### Motion Output View
 - Mixing View에서 최종적으로 계산된 roll, pitch, yaw, heave 값을 모션장치로 보내는 역할을 한다.
+     - Vitcon 모션보드 Version.1에서는 각각의 roll, pitch, yaw, heave 값의 범위는 0~512 다.
 - COM Port
     - 모션 장치와 시리얼 통신을 할 포트를 설정한다.
 - Baud Rate
