@@ -83,6 +83,9 @@ spline_interpolation_rate = 10
         - yaw_max_difference_enable : 최대 변화량 체크 여부 설정
         - yaw_max_difference : 허용 가능한 최대 변화량
         - yaw_range : 값이 표현하는 범위 (최대 변화량을 넘어갈 경우, 대부분 max값 제한에의한 문제이기 때문에 값을 재가공해야 한다.)
-
-
+    - spline
+        - 입력으로 들어온 값을 스플라인 곡선으로 변조하는 역할을 한다. 스플라인 특성상, 지연이 불가피하다. 아직 연구중인 상태라 사용하면 안된다.
+        - spline_enable : 스플라인 곡선 적용 여부 설정
+        - spline_plot_sampling_rate : 전체 값의 등분 비율
+        - spline_interpolation_rate : 선택된 영역의 등분 비율
 
