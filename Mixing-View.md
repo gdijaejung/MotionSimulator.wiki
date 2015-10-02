@@ -1,3 +1,4 @@
+![](https://github.com/gdijaejung/MotionSimulator/blob/master/Doc/mixing%20view.png)
 
 ```
 #input = udp
