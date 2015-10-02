@@ -51,3 +51,7 @@ roll_max_difference_enable = 0
 heave_recover_enable = 0
 heave_max_difference_enable = 0
 ```
+
+- Vitcon 모션보드 Version.1은 roll,pitch,yaw,heave값이 0~512 사이 값으로 표현된다.
+- Logitech Extreme 3D Pro 의 기본 입력값에 맞춰 c1,c2,c3 값을 변경해주면 된다.
+
