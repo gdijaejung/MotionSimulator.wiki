@@ -1,6 +1,7 @@
 ![](https://github.com/gdijaejung/MotionSimulator/blob/master/Doc/udp%20parse.png)
 
 - 모션장치를 동작시키기위해 모션 입력을 받아 파싱하고, 가공하는 역할을 한다. Dirt3의 경우 모션입력이 UDP를 통해 들어오므로, 적당한 포트를 열어 모션정보를 수집해야 한다.
+- UDP로 받은 정보 중, 최종적으로 도출 할 roll, pitch, yaw, heave 값을 결정한다.
 - Port 에디트
     - UDP Server 포트
 - Server Start 버튼
@@ -21,5 +22,6 @@
 - Symbol List
     - 실시간으로 변수의 값을 확인할 수 있다.
 - Parameter Setting
-    - UDP로 받은 정보를 3차원 모델에 적용하기위해 파라메터를 설정한다.
-    - Roll, Pitch, Yaw 값을 설정하면 3DView 화면에 모델이 반응한다.
+    - 최종적으로 선택된 roll, pitch, yaw, heave 값을 지정한다.
+    - Roll, Pitch, Yaw, Heave 값을 설정하면 3DView 화면에 모델이 반응한다.
+
