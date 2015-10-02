@@ -10,6 +10,7 @@
 - Joystick MotionWave Modulator 스크립트
     - [[MotionWave Modulator]]
 - 최종적으로 계산된 값은 joystick_roll, joystick_pitch, joystick_yaw, joystick_heave 에 저장된다.
+- Record 버튼을 눌러 조이스틱으로 만들어진 MotionWave를 저장할 수 있다.
 
 ### VITCON 모션 보드 Version.1 을 조이스틱으로 제어 할 때.
 
