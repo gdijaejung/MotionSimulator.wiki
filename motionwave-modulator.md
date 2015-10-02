@@ -1,8 +1,6 @@
 ### MotionWave Modulator Script
 
 ```
-# udp input
-
 yaw_proportion = 1
 pitch_proportion = 1
 roll_proportion = 1
