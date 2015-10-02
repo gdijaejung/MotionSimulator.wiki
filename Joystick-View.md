@@ -11,7 +11,7 @@
     - [[MotionWave Modulator]]
 - 최종적으로 계산된 값은 joystick_roll, joystick_pitch, joystick_yaw, joystick_heave 에 저장된다.
 
-### VITCON 모션 보드 Version.1 을 조이스틱으로 제어하고자 할 때.
+### VITCON 모션 보드 Version.1 을 조이스틱으로 제어 할 때.
 
 ```
 # joystick
