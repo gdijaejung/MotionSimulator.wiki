@@ -63,9 +63,13 @@ spline_interpolation_rate = 10
 
 - 입력은 roll, pitch, yaw, heave 다.
 - 최종 계산 결과는 다음과 같다.
+    - roll = (new_roll - old_roll) * roll_proportion 
+    - pitch = (new_pitch - old_pitch) * pitch_proportion 
+    - yaw = (new_yaw - old_yaw) * yaw_proportion 
+    - heave = (new_heave - old_heave) * heave_proportion 
     - out_roll = roll*roll*roll_c1 + roll*roll_c2 + roll_c3
     - out_pitch = pitch*pitch*pitch_c1 + pitch*pitch_c2 + pitch_c3
     - out_yaw = yaw*yaw*yaw_c1 + yaw*yaw_c2 + yaw_c3
     - out_heave = heave*heave*heave_c1 + heave*heave_c2 + heave_c3
-
-
+- 예외상황 처리
+    - recover, difference, 
