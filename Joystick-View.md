@@ -1,2 +1,53 @@
+![](https://github.com/gdijaejung/MotionSimulator/blob/master/Doc/joystick%20view.png)
 
 ### JoyStick View
+- Logitech Extreme 3D Pro 입력을 받아 roll, pitch, yaw, heave를 표현한다.
+- 기본 조이스틱 값 범위는 다음과 같다.
+    - yaw : -128~ +127
+    - pitch : -512 ~ 512
+    - roll : -512 ~ 512
+    - heave : -128 ~ 127
+- Joystick MotionWave Modulator 스크립트
+    - [[MotionWave Modulator]]
+
+
+### VITCON 모션 보드 Version.1 을 조이스틱으로 제어하고자 할 때.
+
+```
+# joystick
+
+yaw_proportion = 0.5
+pitch_proportion = 0.5
+roll_proportion = 0.5
+heave_proportion = 0.5
+
+spline_enable = 0
+
+yaw_c1 = 0
+yaw_c2 = 2
+yaw_c3 = 256
+
+pitch_c1 = 0
+pitch_c2 = 0.5
+pitch_c3 = 256
+
+roll_c1 = 0
+roll_c2 = 0.5
+roll_c3 = 256
+
+heave_c1 = 0
+heave_c2 = 2
+heave_c3 = 256
+
+spline_plot_sampling_rate = 10
+spline_interpolation_rate = 10
+
+yaw_recover_enable = 0
+yaw_max_difference_enable = 0
+pitch_recover_enable = 0
+pitch_max_difference_enable = 0
+roll_recover_enable = 0
+roll_max_difference_enable = 0
+heave_recover_enable = 0
+heave_max_difference_enable = 0
+```
