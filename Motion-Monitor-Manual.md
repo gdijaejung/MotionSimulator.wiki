@@ -5,4 +5,5 @@ Motion Monitor 세팅 순서
 1. [[UDP Parse View]]
 2. [[UDP Input View]]
 3. [[Mixing View]]
+4. [[Motion Output View]]
 
