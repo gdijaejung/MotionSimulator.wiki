@@ -2,4 +2,6 @@ Motion Monitor는 레이싱 게임으로부터 자동차의 상태를 입력받�
 
 Motion Monitor 세팅 순서
 
-1. [[UDP Input]]
+1. [[UDP Parse View]]
+2. [[UDP Input View]]
+
