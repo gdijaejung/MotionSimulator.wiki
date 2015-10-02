@@ -1,5 +1,6 @@
 ![](https://github.com/gdijaejung/MotionSimulator/blob/master/Doc/udp%20parse.png)
 
+- 모션장치를 동작시키기위해 모션 입력을 받아 파싱하고, 가공하는 역할을 한다. Dirt3의 경우 모션입력이 UDP를 통해 들어오므로, 적당한 포트를 열어 모션정보를 수집해야 한다.
 - Port 에디트
     - UDP Server 포트
 - Server Start 버튼
