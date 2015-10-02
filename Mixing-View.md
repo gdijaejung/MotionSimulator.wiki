@@ -51,7 +51,7 @@ mixing_bias_heave = 0
     - mixing_bias_pitch : pitch 기본 값
     - mixing_bias_roll : roll 기본 값
     - mixing_bias_heave : heave 기본 값
-- 최종 계산 
+- 최종 계산식
     - all = 0 일 때
 ```
         roll = mixing_input1_enable * joystick_roll * mixing_rate1_roll + 
@@ -59,13 +59,19 @@ mixing_bias_heave = 0
                mixing_input3_enable * motionwave_roll * mixing_rate3_roll + 
                mixing_bias_roll
 ```
-    - all > 0 일 때
+
+
+- all > 0 일 때
+
+
 ```
         roll = mixing_input1_enable * joystick_roll * mixing_rate1_all + 
                mixing_input2_enable * udp_roll * mixing_rate2_all + 
                mixing_input3_enable * motionwave_roll * mixing_rate3_all + 
                mixing_bias_roll
 ```
+
+- 나머지 yaw, pitch, heave도 같은 방식으로 계산된다.
 
 
 
