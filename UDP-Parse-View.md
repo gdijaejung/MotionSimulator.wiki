@@ -10,6 +10,7 @@
 - Protocol Command Editor
     - UDP로부터 들어오는 바이너리 정보를 분석하는 규칙을 설정한다.
     - 문법
+        - # 한 줄 주석
         - (byte count), (type)
         - byte count : 바이트 개수
         - type
