@@ -40,7 +40,7 @@ SimTools 메뉴얼
 http://www.xsimulator.net/simtools-quickstart/
 
 
-자동차 모션 시뮬레이터를 만드느 국내 개발자 유튜브
+자동차 모션 시뮬레이터를 만드는 국내 개발자 유튜브
 https://www.youtube.com/channel/UCXhbeCRXgZpCDmGTSlmJoqQ
 
 
