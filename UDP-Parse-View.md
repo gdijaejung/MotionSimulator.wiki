@@ -1,7 +1,7 @@
 
 ![](https://github.com/gdijaejung/MotionSimulator/blob/master/Doc/udp%20parse%20view.png)
 
-- 게임으로부터 모션 입력을 받아 파싱하고, 가공하는 역할을 한다. Dirt3의 경우 모션입력이 UDP를 통해 들어오므로, 적당한 포트를 열어 모션정보를 수집해야 한다.
+- 게임으로부터 모션 정보를 입력 받아 파싱하고, 가공하는 역할을 한다. Dirt3의 경우 모션입력이 UDP를 통해 들어오므로, 적당한 포트를 열어 모션정보를 수집해야 한다.
 - UDP로 받은 정보 중, 최종적으로 도출 할 roll, pitch, yaw, heave 값을 결정한다.
 - Port 에디트
     - UDP Server 포트
