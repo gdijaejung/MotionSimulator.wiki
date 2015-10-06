@@ -2,7 +2,6 @@
 
 ### Motion Wave View
 - Mixing View에서 최종적으로 계산된 결과 정보를 저장하고, 재생하는 역할을 한다.
-
 - MotionWave File Tree
      - ../media/ 경로의 파일을 리스팅한다.
 - File Information
